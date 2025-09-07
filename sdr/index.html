@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ripex-loadingscreen</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="sky noselect">
+<!-- Background Video -->
+<div class="video-background">
+    <video id="backgroundvideo" width="100%" height="100%" autoplay loop playsinline>
+        <source src="https://cdn.discordapp.com/attachments/1365551416516677683/1385625915580485682/cRspGcKyhzgWCExG.mp4?ex=6856c031&is=68556eb1&hm=f5f1c04badd04f345899a98d040a7bdeb3284f332f8754247de98e3465ff6e98" type="video/mp4">
+        if not.
+    </video>
+    <div class="video-overlay" id="video-overlay"></div>
+</div>
+
+
+    <!-- Social Links -->
+    <div class="social-links" id="social-links">
+        <a href="https://discord.gg/uaee" target="_blank" class="social-button discord" data-tooltip="Join our Discord">
+            <i class="fab fa-discord"></i>
+        </a>
+    </div>
+
+
+    <!-- Main Content Sections -->
+    <div class="content-container">
+        <!-- Staff Team Section -->
+        <div class="content-section" id="staffTeam">
+            <div class="section-header" onclick="toggleSection('staffContent')">
+                <i class="fas fa-users"></i>
+                <span id="staff-title">STAFF TEAM</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="section-content" id="staffContent">
+                <div class="staff-grid">
+                    <div class="person" data-tooltip="Lead Developer">
+                        <img src="img/person4.png" alt="Developer" id="third-staff-img">
+                        <div class="person-info">
+                            <span class="name" id="third-staff-name">BoShhab</span>
+                            <span class="role admin-role" id="third-staff-role"></span>
+                        </div>
+                    </div>
+                    <div class="person" data-tooltip="Lead Developer">
+                        <img src="img/person4.png" alt="Developer" id="third-staff-img">
+                        <div class="person-info">
+                            <span class="name" id="third-staff-name">Bo3of</span>
+                            <span class="role admin-role" id="third-staff-role"></span>
+                        </div>
+                    </div>
+                    <div class="person" data-tooltip="Lead Developer">
+                        <img src="img/person4.png" alt="Developer" id="third-staff-img">
+                        <div class="person-info">
+                            <span class="name" id="third-staff-name">vjmi</span>
+                            <span class="role admin-role" id="third-staff-role"></span>
+                        </div>
+                    </div>
+                    
+                    <div class="person" data-tooltip="Server Admin">
+                        <img src="img/person4.png" alt="Admin" id="fourth-staff-img">
+                        <div class="person-info">
+                            <span class="name" id="fourth-staff-name">Bo M6er</span>
+                            <span class="role admin-role" id="fourth-staff-role"></span>
+                        </div>
+                    </div>
+                        <div class="person" data-tooltip="Server Admin">
+                        <img src="img/person4.png" alt="Admin" id="fourth-staff-img">
+                        <div class="person-info">
+                            <span class="name" id="fourth-staff-name">KX</span>
+                            <span class="role admin-role" id="fourth-staff-role"></span>
+                        </div>
+                    </div>
+                        <div class="person" data-tooltip="Server Admin">
+                        <img src="img/person4.png" alt="Admin" id="fourth-staff-img">
+                        <div class="person-info">
+                            <span class="name" id="fourth-staff-name">R1</span>
+                            <span class="role admin-role" id="fourth-staff-role"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- Server Info Section -->
+        <div class="content-section" id="serverInfo">
+            <div class="section-header" onclick="toggleSection('serverInfoContent')">
+                <i class="fas fa-server"></i>
+                <span id="info-title">SERVER INFORMATION</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="section-content" id="serverInfoContent">
+                <p id=  "i">Lorem ipsum dolor sit amet <span class="highlight-text">consectetur adipisicing</span> elit. Asperiores hic temporibus nemo commodi 
+                    tempora dignissimos alias. Nisi ipsam magni voluptas <span class="highlight-text">illo</span> exercitationem esse quasi alias.</p>
+                <p id="i2"><span class="highlight-text">Lorem</span>, ipsum dolor sit amet consectetur adipisicing elit. Rem nostrum temporibus, in, nesciunt
+                odio libero accusantium saepe amet id, <span class="highlight-text">suscipit explicabo</span> voluptates.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Welcome Message -->
+    <div class="welcome-message" id="welcomeMessage">
+        <span class="player-name" id="welcome-span">'3naty's Family</span>
+        <div class="welcome-subtitle" id="welcome-message">Get ready for an amazing experience!</div>
+</div>
+          <audio autoplay loop>
+            <source src="https://cdn.discordapp.com/attachments/1249615431031848960/1380347227469250610/tiktok_m7mdonfire_7512481088690769160_audio.mp3?ex=6856a9c8&is=68555848&hm=571354a3206e7caa95bf29c7a76cbe37f40a2fcf0ae61a729570c0105fb51a27&" type="audio/mpeg">
+          </audio>
+        </body>
+    <!-- Server Logo -->
+    <div class="logo-container noselect">
+        <img src="logo/logo.png" alt="Server Logo" id="logo">
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="loading" src="song/song1.mp3" autoplay="true" hidden="true" loop="true"></audio>
+
+    <script src="script/main.js"></script>
+    <script src="script/config.js"></script>
+</body>
+</html>
